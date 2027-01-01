@@ -13,7 +13,7 @@
         @unless ($page->legal_page)
         <div id="header" class="text-center">
             <div id="invader-wrapper">
-                <a href="/"></a>
+                <a href="/" aria-label="Home"></a>
             </div>
         </div>
         @endunless
