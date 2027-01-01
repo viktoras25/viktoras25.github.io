@@ -69,17 +69,21 @@
 
     section#description ul {
         list-style: none;
+        padding-left: 0;
     }
 
     @media (max-width: 767px) {
         body {
-            background-position: -70px 80px;
-            background-size: min(100%, 600px) auto;
+            background-image: none;
+        }
+
+        .container-fluid .row {
+            align-content: flex-start;
         }
 
         section#photo-spacer {
-            min-height: min(100vw, 600px);
-            margin-top: 40px;
+            height: min(100vw, 500px);
+            background: url('/img/viktoras_6.jpg') 100% 0 / 161% auto no-repeat;
         }
 
         section#description {
@@ -87,7 +91,7 @@
         }
 
         section#description div#main-text {
-            margin-top: 0;
+            margin-top: 1.5rem;
         }
     }
 
@@ -151,7 +155,7 @@
                     <div>
                         <h1>Viktoras Bezaras</h1>
 
-                        <h5>Engineering Manager at LeasingMarkt.de</h5>
+                        <h5>Engineering Manager</h5>
 @php
     $nowMonths = (int) date('Y') * 12 + (int) date('n');
     $stats = [
