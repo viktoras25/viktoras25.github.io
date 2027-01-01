@@ -4,6 +4,7 @@ title: Viktoras Bezaras · Résumé
 @extends('_layouts.resume')
 
 @section('title', $page->title)
+@section('robots', 'noindex')
 
 @section('head_styles')
 @parent
