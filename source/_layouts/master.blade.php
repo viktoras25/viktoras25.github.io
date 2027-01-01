@@ -23,7 +23,6 @@
         @show
 
         <link href="/css/app.css" rel="stylesheet" type="text/css" />
-        <script src="/js/app.js"></script>
 
         @yield('head_styles')
         @yield('head_scripts')

@@ -1,5 +1,9 @@
 @extends('_layouts.default')
 
+@section('head_scripts')
+<script src="/js/app.js" defer></script>
+@endsection
+
 @section('posts')
     <article class="post">
         <div class="postdata row no-gutters g-0">
