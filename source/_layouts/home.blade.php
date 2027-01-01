@@ -155,7 +155,7 @@
                     <div>
                         <h1>Viktoras Bezaras</h1>
 
-                        <h5>Engineering Manager at LeasingMarkt.de</h5>
+                        <h5>Engineering Manager</h5>
 @php
     $nowMonths = (int) date('Y') * 12 + (int) date('n');
     $stats = [
