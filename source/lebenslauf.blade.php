@@ -6,6 +6,7 @@ description: Lebenslauf von Viktoras Bezaras, Engineering Manager in Leipzig. En
 @extends('_layouts.resume')
 
 @section('title', $page->title)
+@section('robots', 'noindex')
 
 @section('head_styles')
 @parent
