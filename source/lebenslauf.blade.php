@@ -109,9 +109,16 @@ description: Lebenslauf von Viktoras Bezaras, Engineering Manager in Leipzig. En
     .cv2-inner      { padding: 28px 20px; }
     .cv2-photo-wrap { position: static; width: 110px; height: 97px; margin-bottom: 18px; }
     .cv2-name       { font-size: 36px; }
-    .cv2-profile    { font-size: 15.5px; }
+    .cv2-profile    { font-size: 17px; }
     .cv2-row        { flex-wrap: wrap; gap: 2px 14px; }
     .cv2-lang-list  { flex-wrap: wrap; gap: 8px 24px; }
+
+    .cv2-job-title    { font-size: 17px; }
+    .cv2-job-title-sm { font-size: 16px; }
+    .cv2-edu-title    { font-size: 16px; }
+    .cv2-bullet, .cv2-subline, .cv2-desc, .cv2-desc-sm, .cv2-edu-desc, .cv2-lang-level { font-size: 15px; }
+    .cv2-contact, .cv2-sectitle { font-size: 14px; }
+    .cv2-date, .cv2-chip, .cv2-pg-num { font-size: 12px; }
   }
 
   /* Print */
@@ -140,7 +147,7 @@ description: Lebenslauf von Viktoras Bezaras, Engineering Manager in Leipzig. En
       </div>
       <h1 class="cv2-iser cv2-name">Viktoras Bezaras</h1>
       <div class="cv2-accent-bar"></div>
-      <div class="cv2-contact">mail@viktoras.de&nbsp;&nbsp;·&nbsp;&nbsp;Leipzig, Deutschland&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://viktoras.de">viktoras.de</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/viktoras25">github.com/viktoras25</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/vkts/">linkedin.com/in/vkts</a></div>
+      <div class="cv2-contact">mail@viktoras.de&nbsp;&nbsp;·&nbsp; Leipzig, Deutschland&nbsp;&nbsp;·&nbsp; <a href="https://viktoras.de">viktoras.de</a>&nbsp;&nbsp;·&nbsp; <a href="https://github.com/viktoras25">github.com/viktoras25</a>&nbsp;&nbsp;·&nbsp; <a href="https://www.linkedin.com/in/vkts/">linkedin.com/in/vkts</a></div>
       <div class="cv2-divider"></div>
       <p class="cv2-iser cv2-profile">Softwareentwickler, der ins Engineering Management gewachsen ist, ohne den Code aufzugeben. Ich finde, was kaputt ist, und behebe es: überhöhte AWS-Kosten, langsame agile Prozesse, ein schwaches Team. Ich führe leader-leader und vertrauensbasiert, mit Entwicklern, die ihre Bereiche selbst verantworten.</p>
 
