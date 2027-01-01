@@ -83,7 +83,7 @@
 
         section#photo-spacer {
             height: min(100vw, 500px);
-            background: url('/img/viktoras_6.jpg') 100% 0 / cover no-repeat;
+            background: url('/img/viktoras_6.jpg') 100% 0 / 161% auto no-repeat;
         }
 
         section#description {
