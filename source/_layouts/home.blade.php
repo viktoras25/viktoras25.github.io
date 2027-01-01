@@ -69,17 +69,21 @@
 
     section#description ul {
         list-style: none;
+        padding-left: 0;
     }
 
     @media (max-width: 767px) {
         body {
-            background-position: -70px 80px;
-            background-size: min(100%, 600px) auto;
+            background-image: none;
+        }
+
+        .container-fluid .row {
+            align-content: flex-start;
         }
 
         section#photo-spacer {
-            min-height: min(100vw, 600px);
-            margin-top: 40px;
+            height: min(100vw, 500px);
+            background: url('/img/viktoras_6.jpg') 100% 0 / cover no-repeat;
         }
 
         section#description {
@@ -87,7 +91,7 @@
         }
 
         section#description div#main-text {
-            margin-top: 0;
+            margin-top: 1.5rem;
         }
     }
 
